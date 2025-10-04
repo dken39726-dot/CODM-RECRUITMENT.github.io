@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Rangers (PR) | Tactical CoDM Clan</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for tactical aesthetic */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0f1d; /* Deep blue/black background */
+        }
+        /* Style for the angular section separator */
+        .section-divider {
+            background-color: #1f2937;
+            clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 90%);
+        }
+        /* Custom background gradient for the main hero text */
+        .pr-gradient {
+            background-image: linear-gradient(90deg, #dc2626, #f59e0b, #dc2626);
+        }
+        /* Member badge color mapping */
+        .badge-blue { background-color: #3b82f6; }
+        .badge-pink { background-color: #ec4899; }
+        .badge-black { background-color: #4b5563; }
+        .badge-green { background-color: #10b981; }
+        .badge-yellow { background-color: #f59e0b; }
+    </style>
+</head>
+<body class="text-gray-100 antialiased">
+
+    <!-- Hero Section -->
+    <header class="bg-[#111827] py-16 px-4 shadow-xl">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-7xl sm:text-8xl font-black tracking-tighter mb-2 uppercase">
+                <span class="pr-gradient bg-clip-text text-transparent">
+                    PR CLAN
+                </span>
+            </h1>
+            <p class="text-xl sm:text-3xl font-extrabold text-red-500">
+                POWER RANGERS INBOUND
+            </p>
+            <p class="mt-6 text-lg font-semibold text-gray-400">
+                &ldquo;PLAY AND IMPROVE TOGETHER&rdquo; - Your journey to elite skill starts here.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- Recruitment CTA & Status -->
+        <section id="status" class="mb-16">
+            <div class="max-w-4xl mx-auto p-6 bg-[#1f2937] border-b-4 border-red-600 rounded-lg shadow-2xl shadow-red-900/40">
+                <h2 class="text-3xl font-bold text-center text-red-400 mb-4">RECRUITMENT PROTOCOL: ACTIVE</h2>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <p class="text-xl text-gray-300">
+                        Join the squad and become the next Ranger.
+                    </p>
+                    <!-- Apply Button - Added ID for JavaScript to target -->
+                    <a id="enlist-button" href="#" class="inline-block bg-yellow-500 hover:bg-yellow-400 text-gray-900 font-extrabold py-3 px-8 rounded-md transition duration-300 transform hover:scale-105 shadow-md shadow-yellow-500/50 uppercase tracking-widest">
+                        ENLIST NOW
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section - Highly Prominent -->
+        <div class="section-divider py-16 mb-16">
+            <section id="achievements" class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-extrabold uppercase mb-6 text-gray-100">OPERATIONAL HISTORY</h2>
+                <div class="p-8 bg-gray-900 border-4 border-red-600 rounded-lg inline-block shadow-2xl shadow-red-900/60">
+                    <p class="text-xl font-medium text-gray-300">1V1 SNIPER (SR) TOURNAMENTS</p>
+                    <p class="text-9xl font-black text-red-600 tracking-tighter my-2">100<span class="text-6xl">%</span></p>
+                    <p class="text-2xl font-bold text-yellow-500 uppercase">Win Rate Secured</p>
+                </div>
+                <p class="mt-6 text-gray-400 italic text-sm">
+                    Precision is paramount. Our current perfect record reflects our dedicated training regimen.
+                </p>
+            </section>
+        </div>
+
+
+        <!-- Roster Section -->
+        <section id="roster" class="pt-8">
+            <h2 class="text-4xl font-extrabold text-center mb-10 uppercase text-gray-100">FIELD OPERATIVES</h2>
+
+            <!-- Roster Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+
+                <!-- Member 1: Blue -->
+                <div class="bg-gray-800 rounded-xl p-5 text-center shadow-lg hover:shadow-red-700/50 transition duration-300 border-l-4 border-blue-500">
+                    <div class="w-8 h-1 bg-blue-500 mx-auto mb-3 badge-blue"></div>
+                    <h3 class="text-2xl font-bold text-blue-300 uppercase">PR Blue&deg;</h3>
+                    <p class="text-sm text-gray-400 mt-1">SR Specialist / Leader</p>
+                </div>
+
+                <!-- Member 2: Pink -->
+                <div class="bg-gray-800 rounded-xl p-5 text-center shadow-lg hover:shadow-red-700/50 transition duration-300 border-l-4 border-pink-500">
+                    <div class="w-8 h-1 bg-pink-500 mx-auto mb-3 badge-pink"></div>
+                    <h3 class="text-2xl font-bold text-pink-300 uppercase">PR Pink&deg;</h3>
+                    <p class="text-sm text-gray-400 mt-1">Assault / Logistics</p>
+                </div>
+
+                <!-- Member 3: Black -->
+                <div class="bg-gray-800 rounded-xl p-5 text-center shadow-lg hover:shadow-red-700/50 transition duration-300 border-l-4 border-gray-500">
+                    <div class="w-8 h-1 bg-gray-500 mx-auto mb-3 badge-black"></div>
+                    <h3 class="text-2xl font-bold text-gray-300 uppercase">PR Black&deg;</h3>
+                    <p class="text-sm text-gray-400 mt-1">Entry Fragger</p>
+                </div>
+
+                <!-- Member 4: Green -->
+                <div class="bg-gray-800 rounded-xl p-5 text-center shadow-lg hover:shadow-red-700/50 transition duration-300 border-l-4 border-green-500">
+                    <div class="w-8 h-1 bg-green-500 mx-auto mb-3 badge-green"></div>
+                    <h3 class="text-2xl font-bold text-green-300 uppercase">PR Green&deg;</h3>
+                    <p class="text-sm text-gray-400 mt-1">Rotator / Objective</p>
+                </div>
+
+                <!-- Member 5: Yellow -->
+                <div class="bg-gray-800 rounded-xl p-5 text-center shadow-lg hover:shadow-red-700/50 transition duration-300 border-l-4 border-yellow-500">
+                    <div class="w-8 h-1 bg-yellow-500 mx-auto mb-3 badge-yellow"></div>
+                    <h3 class="text-2xl font-bold text-yellow-300 uppercase">PR Yellow&deg;</h3>
+                    <p class="text-sm text-gray-400 mt-1">Anchor / Sentinel</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#111827] mt-16 py-8 text-center text-gray-500 text-sm border-t border-red-600/30">
+        <p>PR CLAN // OPERATIONAL STATUS: ONLINE</p>
+        <p class="mt-1 text-xs text-gray-600">Built for the future of competitive mobile gaming.</p>
+    </footer>
+
+    <!-- Recruitment Portal Modal (Initially Hidden) -->
+    <div id="recruitment-modal" class="fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-gray-900 rounded-xl shadow-2xl max-w-lg w-full border border-red-600/50 p-6 sm:p-8 transform transition-all duration-300">
+            <h3 class="text-3xl font-extrabold text-yellow-500 mb-2">RECRUITMENT PORTAL</h3>
+            <p class="text-gray-400 mb-6 border-b border-gray-700 pb-4">
+                Enter your mock contact email. This is for **demonstration purposes only** and will not be stored.
+            </p>
+
+            <div class="space-y-4">
+                <!-- Email Input Field -->
+                <div>
+                    <label for="email-input" class="block text-sm font-medium text-gray-300 mb-2">OPERATIVE EMAIL (MOCK)</label>
+                    <input type="email" id="email-input" placeholder="ranger.handle@email.com"
+                           class="w-full px-4 py-3 bg-gray-800 text-gray-100 border border-gray-700 focus:border-red-500 focus:ring-1 focus:ring-red-500 rounded-md transition duration-200"
+                           required>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="pt-2 flex justify-end space-x-3">
+                    <button id="close-modal" class="bg-gray-700 hover:bg-gray-600 text-gray-300 font-semibold py-2 px-4 rounded-lg transition duration-200">
+                        Cancel
+                    </button>
+                    <button id="submit-modal" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition duration-200 shadow-lg shadow-red-600/30">
+                        Submit Application
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Get references to all necessary elements
+        const enlistButton = document.getElementById('enlist-button');
+        const recruitmentModal = document.getElementById('recruitment-modal');
+        const closeModalButton = document.getElementById('close-modal');
+        const submitModalButton = document.getElementById('submit-modal');
+        const emailInput = document.getElementById('email-input');
+
+        // --- Core Modal Visibility Logic ---
+
+        // Show the modal when the "ENLIST NOW" button is clicked
+        enlistButton.addEventListener('click', (e) => {
+            e.preventDefault(); // Stop the link from navigating
+            recruitmentModal.classList.remove('hidden');
+        });
+
+        // Hide the modal when the "Cancel" button is clicked
+        closeModalButton.addEventListener('click', () => {
+            recruitmentModal.classList.add('hidden');
+        });
+
+        // Handle the mock submission and hide the modal
+        submitModalButton.addEventListener('click', () => {
+            const email = emailInput.value.trim();
+
+            if (email) {
+                // Mock submission successful
+                alertMessage(`Application received for ${email}! A recruiter will contact you soon.`);
+                emailInput.value = ''; // Clear input
+            } else {
+                // Mock validation failed
+                alertMessage('ERROR: Please enter a mock email address to submit the application.');
+            }
+
+            // Hide the modal regardless of validation result
+            recruitmentModal.classList.add('hidden');
+        });
+
+        // --- Custom Message Box Function (Replaces alert()) ---
+
+        /**
+         * Creates and displays a temporary custom message box.
+         * @param {string} message - The message to display.
+         */
+        function alertMessage(message) {
+            const messageBox = document.createElement('div');
+            messageBox.className = 'fixed inset-0 z-[60] flex items-center justify-center bg-black bg-opacity-80 p-4 backdrop-blur-sm';
+            
+            // HTML for the message box structure
+            messageBox.innerHTML = `
+                <div class="bg-gray-800 p-6 rounded-lg shadow-2xl max-w-sm w-full border-t-4 border-yellow-500 text-center animate-pulse-once">
+                    <p class="text-xl font-semibold text-gray-100 mb-4">${message}</p>
+                    <button onclick="this.parentNode.parentNode.remove()" class="bg-yellow-500 hover:bg-yellow-400 text-gray-900 font-bold py-2 px-4 rounded transition duration-200 transform hover:scale-105">
+                        Dismiss
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(messageBox);
+        }
+    </script>
+</body>
+</html>
+
